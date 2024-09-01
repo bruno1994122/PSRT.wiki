@@ -21,7 +21,8 @@ chmod +x runp.sh
 ### executando...
 digite isso para executar:
 ```bash
-./runp.sh
+./runp.sh caminho/arquivo.psr
 ```
+nota:troque o `caminho/arquivo.psr` para o caminho do arquivo PSR.
 ## fim
 esse é o fim, tchau
